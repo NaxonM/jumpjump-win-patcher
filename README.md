@@ -8,6 +8,14 @@ Standalone **BYOI (Bring Your Own Installer)** patcher for **JumpJump VPN Window
 
 > **Source & integrity note:** To prevent rapid upstream breakage and automated cloning, this public repository hosts **binary-only releases** (`jj-win-patcher.exe` + `SHA256SUMS.txt`). Always verify the SHA-256 checksum below before running. Obfuscated Go binaries may trigger occasional heuristic false positives on some AV engines; you can inspect the file hash against the release checksum and `VirusTotal`.
 
+## Supported & Tested Official Installer
+- Official Windows download page: **[JumpJump VPN for Windows (`jumpjump.io`)](https://jumpjump.io/#/home/index)**
+- **Tested ONLY on JumpJump VPN Windows `3.5.2` (`jumpsetup-3.5.2.exe`, `75,297,782` bytes)** with these exact hashes:
+  - `MD5`: `eda77074fe062be62b8bfb59d9d7f730`
+  - `SHA-1`: `841d1a11c4460f7d6b7d69c6add5cfdbb02f06cb`
+  - `SHA-256`: `f02e82f61a2afcb5b8807dee323afca6463801d746fdcc6acc8463549bfc0ac2`
+- **Important notice:** The official website currently displays a different installer hash (`MD5: 483f7fa7ea8227ab7c2a11a063e5dc64`, `SHA-1: 33fc5cfd3900ed7a872d947425780499846aaddc`, `SHA-256: 91d81f713fb485e7ac671a83128901410d0a7b3102682fcc1b73ef778e6089e5`). **This release has only been tested against the `jumpsetup-3.5.2.exe` hashes above**; if your downloaded installer differs, `data\app.so` UI offsets may not match (try `-no-ui-clean` or wait for an updated patcher).
+
 ## Quick Start
 1. Download `jj-win-patcher.exe` and `SHA256SUMS.txt` from [Releases](https://github.com/NaxonM/jumpjump-win-patcher/releases/latest).
 2. Verify checksum in PowerShell:

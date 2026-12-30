@@ -14,7 +14,7 @@
   - `MD5`: `eda77074fe062be62b8bfb59d9d7f730`
   - `SHA-1`: `841d1a11c4460f7d6b7d69c6add5cfdbb02f06cb`
   - `SHA-256`: `f02e82f61a2afcb5b8807dee323afca6463801d746fdcc6acc8463549bfc0ac2`
-- **تذکر مهم:** سایت رسمی در حال حاضر هش متفاوتی نمایش می‌دهد (`MD5: 483f7fa7ea8227ab7c2a11a063e5dc64`، `SHA-1: 33fc5cfd3900ed7a872d947425780499846aaddc`، `SHA-256: 91d81f713fb485e7ac671a83128901410d0a7b3102682fcc1b73ef778e6089e5`). **این پچر فقط روی نسخه‌ی `3.5.2` با هش‌های فایل تست‌شده در بالا آزمایش شده است**؛ روی بیلدهای دیگر ممکن است آفست‌های `data\app.so` متفاوت باشد (یا نیاز به `-no-ui-clean` باشد).
+- روی بیلدهای دیگر ممکن است آفست‌های `data\app.so` متفاوت باشد (در این حالت از `-no-ui-clean` استفاده کنید یا منتظر آپدیت بمانید).
 
 ## شروع سریع
 1. فایل‌های `jj-win-patcher.exe` و `SHA256SUMS.txt` را از [Releases](https://github.com/NaxonM/jumpjump-win-patcher/releases/latest) دانلود کنید.
